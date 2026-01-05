@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Engagement</title>
+        <style>
+body{
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container{
+    border: 1px black solid;
+    background-color: white;
+    margin: auto;
+    padding: 75px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+    max-width: 90%; /* make it shrink on small screens */
+    box-sizing: border-box;
+}
+
+h1{
+    color:#d6336c ;
+    text-decoration: double underline black;
+    font-style: italic;
+    -webkit-text-stroke: 1px black;
+}
+
+.ring {
+    font-size: 25px;
+    margin: 15px ;
+    animation: sparkle 1.5s infinite;
+}
+
+button{
+    border: 1px black solid;
+    border-radius: 12px;
+    padding:10px ;
+    margin: auto;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    cursor: pointer;
+    color: black;
+    font-style: italic;
+    transition: 0.3s;
+}
+
+button:hover{
+    border: 1px black solid;
+    border-radius: 12px;
+    transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes sparkle {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+/* RESPONSIVE STYLES */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 50px;
+    }
+    .ring {
+        font-size: 20px;
+        margin: 10px;
+    }
+    h1 {
+        font-size: 1.8rem;
+        -webkit-text-stroke: 0.8px black;
+    }
+    button {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 100px;
+    }
+    h1 {
+        font-size: 2.3rem;
+        -webkit-text-stroke: 0.5px black;
+    }
+    .ring {
+        font-size: 28px;
+        margin: 8px;
+    }
+    button {
+        padding: 9px;
+        font-size: 1rem;
+    }
+    p, h2 {
+        font-size: 1.1rem;
+    }
+}
+</style>
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <h1 id="h1">WELCOME</h1>
+<div class="ring">💍</div>
+    <h3 id="parah">Click this</h3>
+    <button id="btn" onclick="show()">CLICK ME</button>
+    <h3 id="result"></h3>
+    </div>
+    <script>
+    function show() {
+        var name1=prompt('Entre your name')
+        var name2=prompt('Entre your life Fiance name')
+        document.getElementById("result").innerHTML = "<h1>CONGRATULATION</h1>\n"+"\n"+
+        "<span style='color:#d6336c; text-decoration:underline black; font-style:italic;-webkit-text-stroke: 0.5px gold; '>"
+        +name1+"</span>"+" "+
+        "<span style='color:#d6336c; text-decoration:underline black; font-style:italic;-webkit-text-stroke: 0.5px gold; '>"
+        +"and"+"</span>"+" "+
+        "<span style='color:#d6336c; text-decoration:underline black; font-style:italic;-webkit-text-stroke: 0.5px gold; '>"
+        +name2+"</span>"+" "+
+        "\n"
+        +"<h2>Congratulations on your Engagement!</h2>"+"<p>Wishing you both a lifetime of love, happiness, and laughter</p>";
+        document.getElementById("parah").style.display="none"
+        document.getElementById("btn").style.display="none"
+        document.getElementById("h1").style.display="none"
+       document.querySelector(".ring").innerHTML = "🌹"; 
+    }
+    </script>
+</body>
+</html>
